@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Retro Platformer - Full Screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+
+
+    <!-- UI Overlay for Score and Status Messages -->
+    <div id="ui-layer">
+        <div id="score">SCORE: 0</div>
+        <div id="game-over-screen" class="hidden">
+            <h1>GAME OVER</h1>
+            <p>Press any key or click to restart</p>
+        </div>
+    </div>
+    <!-- Add this before <canvas id="gameCanvas"></canvas> -->
+<div id="mobile-controls">
+    <button id="btn-left">LEFT</button>
+    <button id="btn-jump">JUMP</button>
+    <button id="btn-right">RIGHT</button>
+</div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <script src="game.js"></script>
+</body>
+</html>
